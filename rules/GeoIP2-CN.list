@@ -5182,6 +5182,7 @@ IP-CIDR,182.240.0.0/13,no-resolve
 IP-CIDR,182.254.0.0/18,no-resolve
 IP-CIDR,182.254.64.0/18,no-resolve
 IP-CIDR,182.254.128.0/17,no-resolve
+IP-CIDR,182.255.60.0/22,no-resolve
 IP-CIDR,183.0.0.0/10,no-resolve
 IP-CIDR,183.64.0.0/13,no-resolve
 IP-CIDR,183.78.161.0/24,no-resolve
